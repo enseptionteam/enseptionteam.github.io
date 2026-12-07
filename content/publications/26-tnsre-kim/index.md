@@ -13,7 +13,11 @@ authors:
 - Mooseop Kim
 - Chi Yoon Jeong
 
-author_notes: []
+author_notes:
+- 'Equal contribution'
+- 'Equal contribution'
+- ''
+- ''
 
 date: '2026-12-03'
 
