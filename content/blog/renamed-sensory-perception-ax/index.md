@@ -4,6 +4,9 @@ summary: Following ETRI's organization-wide restructuring for the national AI
   transformation (AX), our lab has been renamed the Sensory-Perception AX
   Research Section.
 date: 2026-08-11T00:00:00.000Z
+image:
+  caption: "A symbolic image for the renaming — geometric architecture against a
+    vivid blue sky (photo by Jan van der Wolf, Pexels)"
 authors:
   - admin
 tags:
